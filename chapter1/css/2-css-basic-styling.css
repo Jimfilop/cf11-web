@@ -1,0 +1,46 @@
+body {
+  background-color: lightblue;
+  font-size: large;
+}
+
+p {
+  background-color: yellow; 
+}
+
+.bg-paragraph-orange {
+  background-color: orange;
+}
+
+.font-color-blue {
+  color: blue;
+}
+
+#uniqueParagraph {
+  font-weight: bold;
+}
+
+input[type="text"] {
+  border: 50px groove red;
+}
+
+input[type="email"] {
+  border: 100px groove green;
+}
+
+.container>h2 {
+  font-weight: bolder;
+  color: white;
+}
+
+ul li:first-child {
+  font-weight: bold;
+}
+
+ul li:nth-child(odd) {
+  color: white;
+}
+
+button:hover {
+  background-color: orange;
+  cursor: pointer;
+}
